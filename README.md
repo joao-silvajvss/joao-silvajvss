@@ -4,7 +4,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas** na **Universidade Presbi
 
 - 🎓 Cursando **Análise e Desenvolvimento de Sistemas** (Mackenzie)
 - 💼 Atualmente atuando como **Auxiliar de Captação e Engajamento** na Uello Tecnologia
-- 🛠️ Focado no aprendizado e desenvolvimento com **Java**, **Python**, **SQL** e **Banco de Dados**
+- 🛠️ Focado no aprendizado de **Java**, **Python**, **HTML5**, **CSS3**, **SQL** e **Banco de Dados**
 - 📜 Certificado em **Oracle Database Foundations & Design** (Oracle Academy)
 - 🎯 Buscando oportunidades na área de Tecnologia (Desenvolvimento / Suporte / Banco de Dados / Análise de Dados)
 
@@ -12,9 +12,11 @@ Estudante de **Análise e Desenvolvimento de Sistemas** na **Universidade Presbi
 
 ### 🛠️ Tecnologias e Ferramentas
 
-**Linguagens & Banco de Dados:**
+**Linguagens, Web & Banco de Dados:**
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
 [![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.oracle.com/database/sqldeveloper/)
 [![Oracle](https://img.shields.io/badge/Oracle_Database-F80000?style=for-the-badge&logo=oracle&logoColor=white)](https://www.oracle.com/database/)
 
