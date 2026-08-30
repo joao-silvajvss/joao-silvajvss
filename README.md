@@ -6,6 +6,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas** (Mackenzie) com base té
 - 💼 **Atuação:** Auxiliar de Captação e Engajamento na Uello Tecnologia
 - 🛠️ **Foco:** Java, Python, HTML5, CSS3, MySQL, SQL e Oracle Database
 - 📜 **Certificação:** Oracle Database Foundations & Design (Oracle Academy)
+- 🎯 Buscando oportunidades na área de Tecnologia (Desenvolvimento / Suporte / Banco de Dados / Análise de Dados)
 
 ---
 
